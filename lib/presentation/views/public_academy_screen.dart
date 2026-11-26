@@ -98,21 +98,21 @@ class PublicAcademyScreen extends StatelessWidget {
                     ],
                   ),
                 ),
-                SizedBox(height: 16.h),
-                _sectionCard(
-                  icon: LucideIcons.calendarClock,
-                  title: 'Class Timetable',
-                  child: Column(
-                    children: [
-                      _scheduleRow('2:30 PM – 3:15 PM', 'Class XI'),
-                      _scheduleRow('3:15 PM – 4:10 PM', 'Class XII'),
-                      _scheduleRow('4:15 PM – 5:15 PM', 'Class IX — Girls'),
-                      _scheduleRow('5:15 PM – 6:15 PM', 'Class X — Girls'),
-                      _scheduleRow('6:15 PM – 7:15 PM', 'Class IX — Boys'),
-                      _scheduleRow('7:15 PM – 8:15 PM', 'Class X — Boys'),
-                    ],
-                  ),
-                ),
+                // SizedBox(height: 16.h),
+                // _sectionCard(
+                //   icon: LucideIcons.calendarClock,
+                //   title: 'Class Timetable',
+                //   child: Column(
+                //     children: [
+                //       _scheduleRow('2:30 PM – 3:15 PM', 'Class XI'),
+                //       _scheduleRow('3:15 PM – 4:10 PM', 'Class XII'),
+                //       _scheduleRow('4:15 PM – 5:15 PM', 'Class IX — Girls'),
+                //       _scheduleRow('5:15 PM – 6:15 PM', 'Class X — Girls'),
+                //       _scheduleRow('6:15 PM – 7:15 PM', 'Class IX — Boys'),
+                //       _scheduleRow('7:15 PM – 8:15 PM', 'Class X — Boys'),
+                //     ],
+                //   ),
+                // ),
                 SizedBox(height: 16.h),
                 _sectionCard(
                   icon: LucideIcons.users,
